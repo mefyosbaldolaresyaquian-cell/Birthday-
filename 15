@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
     <title>Mis XV Años • Dilia Abigail</title>
+    <meta name="theme-color" content="#030d18">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_GT">
     <meta property="og:title" content="Mis XV Años • Dilia Abigail Lares Yaquian">
     <meta property="og:description" content="09 de Enero, 2027 • Santa Elena, Petén. Acompáñame en esta noche mágica.">
     <meta property="og:image" content="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1200&q=80">
@@ -46,7 +49,7 @@
     <style>
         body {
             background-color: #030d18;
-            background-image: 
+            background-image:
                 radial-gradient(circle at 20% 20%, rgba(22, 74, 122, 0.35) 0%, transparent 45%),
                 radial-gradient(circle at 80% 70%, rgba(78, 168, 222, 0.2) 0%, transparent 50%);
             -webkit-tap-highlight-color: transparent;
@@ -62,6 +65,7 @@
             background: linear-gradient(90deg, #cfa349 0%, #fff3d1 50%, #cfa349 100%);
             background-size: 200% auto;
             -webkit-background-clip: text;
+            background-clip: text;
             -webkit-text-fill-color: transparent;
             animation: shimmer 5s linear infinite;
         }
@@ -109,9 +113,36 @@
         .safe-bottom {
             padding-bottom: calc(1rem + env(safe-area-inset-bottom));
         }
+
+        /* Control deslizable de la barra de música (visible en Chrome, Safari y Firefox) */
+        #music-seek::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 14px;
+            height: 14px;
+            border-radius: 50%;
+            background: #e6c989;
+            box-shadow: 0 0 6px rgba(230, 201, 137, 0.7);
+        }
+        #music-seek::-moz-range-thumb {
+            width: 14px;
+            height: 14px;
+            border: 0;
+            border-radius: 50%;
+            background: #e6c989;
+        }
+
+        /* Respeta a quienes tienen las animaciones desactivadas */
+        @media (prefers-reduced-motion: reduce) {
+            .animate-float,
+            .gold-shimmer,
+            .pearl-particle,
+            .music-active { animation: none; }
+            .reveal { transition: none; opacity: 1; transform: none; }
+        }
     </style>
 </head>
-<body class="text-ocean-pearl font-sans antialiased selection:bg-ocean-champagne selection:text-abyss overflow-x-hidden" id="main-body">
+<body class="text-ocean-pearl font-sans antialiased selection:bg-ocean-champagne selection:text-abyss overflow-x-hidden overflow-hidden" id="main-body">
 
     <div id="particles-container" aria-hidden="true"></div>
 
@@ -129,9 +160,9 @@
             <div class="text-ocean-champagne/80 text-base mb-2 tracking-[0.35em]">✦ ✧ ✦</div>
             <p class="font-editorial italic text-lg text-ocean-champagne leading-snug mb-1">Una noche mágica bajo las estrellas y el mar</p>
             <p class="font-sans text-[10px] uppercase tracking-[0.32em] text-white/70 mb-3">Mis XV Años</p>
-            
+
             <h2 class="font-script text-5xl sm:text-6xl gold-shimmer py-1 leading-tight">Dilia Abigail</h2>
-            
+
             <div class="flex items-center justify-center gap-3 my-5">
                 <span class="h-px w-10 bg-gradient-to-r from-transparent to-ocean-champagne"></span>
                 <i class="fas fa-gem text-xs text-ocean-champagne"></i>
@@ -171,13 +202,13 @@
     <!-- PORTADA -->
     <header class="relative min-h-[100dvh] flex flex-col items-center justify-center text-center px-5 pt-8 pb-24 overflow-hidden">
         <div class="absolute inset-0 z-0">
-            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1080&q=80" alt="Océano Nocturno" class="w-full h-full object-cover opacity-35 scale-105">
+            <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1080&q=80" alt="Océano nocturno" class="w-full h-full object-cover opacity-35 scale-105">
             <div class="absolute inset-0 bg-gradient-to-b from-abyss/80 via-ocean-dark/60 to-abyss"></div>
         </div>
 
         <div class="relative z-10 w-full max-w-xl mx-auto animate-float">
             <p class="font-sans text-[11px] tracking-[0.4em] text-ocean-champagne uppercase mb-3">Mis XV Años</p>
-            
+
             <h1 class="font-script text-6xl sm:text-7xl md:text-8xl gold-shimmer drop-shadow-[0_5px_25px_rgba(230,201,137,0.3)] leading-tight mb-1">
                 Dilia Abigail
             </h1>
@@ -268,7 +299,7 @@
         <div class="max-w-lg mx-auto">
             <div class="text-center mb-10">
                 <p class="font-editorial italic text-lg text-ocean-champagne mb-1">Acompáñame en cada momento</p>
-                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.18em] uppercase">Itinerario & Ubicación</h2>
+                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.18em] uppercase">Itinerario &amp; Ubicación</h2>
             </div>
 
             <div class="space-y-6">
@@ -289,7 +320,7 @@
                     <div class="w-14 h-14 rounded-full bg-abyss/60 border border-ocean-champagne/40 flex items-center justify-center mx-auto mb-5 text-ocean-champagne text-xl">
                         <i class="fas fa-champagne-glasses"></i>
                     </div>
-                    <h3 class="font-royal text-lg sm:text-xl text-white mb-1.5">Recepción & Gala</h3>
+                    <h3 class="font-royal text-lg sm:text-xl text-white mb-1.5">Recepción &amp; Gala</h3>
                     <p class="text-ocean-champagne font-medium tracking-widest text-xs uppercase mb-4">09 Enero 2027 • 7:00 PM</p>
                     <p class="font-editorial text-xl text-white mb-0.5">Salón de Eventos • Santa Elena</p>
                     <p class="text-[11px] tracking-wider text-white/70 uppercase mb-6">Flores, Petén, Guatemala</p>
@@ -437,6 +468,9 @@
         }
 
         function enterInvitation() {
+            // Libera el scroll de la página
+            document.body.classList.remove("overflow-hidden");
+
             const welcomeScreen = document.getElementById("welcome-screen");
             welcomeScreen.style.opacity = "0";
             welcomeScreen.style.pointerEvents = "none";
@@ -464,7 +498,7 @@
                 music.play().then(() => {
                     setPlayingUI(true);
                     fadeVolume(0.75, 900);
-                });
+                }).catch(err => console.log("No se pudo reproducir:", err));
             }
         }
 
@@ -498,6 +532,7 @@
         // Pausar si el usuario cambia de pestaña o bloquea el teléfono
         document.addEventListener("visibilitychange", () => {
             if (document.hidden && isPlaying) {
+                clearInterval(fadeInterval);
                 music.pause();
                 setPlayingUI(false);
             }
@@ -505,6 +540,7 @@
 
         // 4. Cuenta regresiva (09 Enero 2027, 5:00 PM hora Guatemala)
         const eventDate = new Date("2027-01-09T17:00:00-06:00").getTime();
+        let countdownInterval; // se declara ANTES de usarla
 
         function updateCountdown() {
             const now = new Date().getTime();
@@ -527,7 +563,7 @@
             document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
         }
         updateCountdown();
-        const countdownInterval = setInterval(updateCountdown, 1000);
+        countdownInterval = setInterval(updateCountdown, 1000);
 
         // 5. Lógica RSVP
         function toggleGuestCount() {
@@ -546,7 +582,7 @@
 
         function sendWhatsApp(e) {
             e.preventDefault();
-            const phoneNumber = "50250889845"; 
+            const phoneNumber = "50250889845";
             const name = document.getElementById("guest-name").value.trim();
             const attendance = document.getElementById("guest-attendance").value;
             const isAttending = !attendance.includes("no podré");
@@ -554,11 +590,11 @@
             const message = document.getElementById("guest-message").value.trim();
 
             let text = `¡Hola! Soy *${name}*.\nConfirmo mi respuesta para los XV años de *Dilia Abigail Lares Yaquian*:\n\n• *Asistencia:* ${attendance}`;
-            
+
             if (isAttending) {
                 text += `\n• *Personas:* ${count}`;
             }
-            
+
             if (message !== "") {
                 text += `\n• *Dedicatoria:* "${message}"`;
             }
