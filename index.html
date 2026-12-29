@@ -204,7 +204,7 @@
         </div>
     </div>
 
-    <!-- AUDIO DE FONDO LOCAL (Colocar lejos-de-ti.mp3 en la misma carpeta o importar uno desde el botón) -->
+    <!-- AUDIO DE FONDO LOCAL -->
     <audio id="bg-music" loop preload="auto">
         <source src="lejos-de-ti.mp3" type="audio/mpeg">
     </audio>
@@ -253,14 +253,13 @@
                 <i class="fas fa-envelope-open-text text-sm"></i> Abrir Invitación
             </button>
 
-            <!-- Opción discreta para importar un audio personalizado desde el teléfono -->
             <button type="button" onclick="triggerAudioImport()" class="mt-4 inline-flex items-center gap-1.5 text-[10px] uppercase tracking-[0.2em] text-white/60 hover:text-ocean-champagne transition-colors py-1 px-3">
                 <i class="fas fa-folder-open"></i> Cambiar / Importar Audio
             </button>
         </div>
     </div>
 
-    <!-- MINI-BARRA / REPRODUCTOR MUSICAL MEJORADO PARA TELÉFONO -->
+    <!-- MINI-BARRA / REPRODUCTOR MUSICAL -->
     <div id="music-widget" class="fixed bottom-4 left-4 right-4 z-40 max-w-md mx-auto glass-card rounded-2xl px-3.5 py-2.5 border border-ocean-champagne/45 flex items-center justify-between gap-2.5 transition-all duration-300" style="margin-bottom: env(safe-area-inset-bottom);">
         <button id="music-btn" onclick="toggleMusic()" aria-label="Pausar o reproducir música" class="w-11 h-11 shrink-0 rounded-full bg-gradient-to-br from-ocean-champagne to-ocean-gold text-abyss flex items-center justify-center active:scale-95 transition-transform shadow-md">
             <i id="music-icon" class="fas fa-play text-sm ml-0.5"></i>
@@ -269,7 +268,6 @@
         <div class="flex-1 min-w-0">
             <div class="flex items-center justify-between text-[11px] mb-1">
                 <div class="flex items-center gap-2 min-w-0">
-                    <!-- Ecualizador visual -->
                     <div id="eq-indicator" class="flex items-end gap-[2px] h-3.5 shrink-0">
                         <span class="eq-bar h-1"></span>
                         <span class="eq-bar h-2"></span>
@@ -330,7 +328,7 @@
                     <p class="text-[11px] tracking-[0.25em] uppercase text-white/85 mt-1">Santa Elena, Petén</p>
                 </div>
 
-                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Dilia+Abigail+Lares+Yaquian&dates=20270109T230000Z/20270110T060000Z&details=Celebraci%C3%B3n+de+Mis+XV+A%C3%B1os.+Acci%C3%B3n+de+Gracias+5:00+PM+y+Recepci%C3%B3n+7:00+PM.&location=16.914323421864253,-89.94261291880751" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ocean-champagne hover:text-white transition-colors py-3 px-6 rounded-full border border-ocean-champagne/40 bg-abyss/60 active:scale-95">
+                <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=XV+A%C3%B1os+de+Dilia+Abigail+Lares+Yaquian&dates=20270109T230000Z/20270110T060000Z&details=Celebraci%C3%B3n+de+Mis+XV+A%C3%B1os.+Sal%C3%B3n+de+Eventos+Las+Palmas+7:00+PM.&location=16.914323421864253,-89.94261291880751" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-[11px] uppercase tracking-[0.22em] text-ocean-champagne hover:text-white transition-colors py-3 px-6 rounded-full border border-ocean-champagne/40 bg-abyss/60 active:scale-95">
                     <i class="far fa-calendar-plus"></i> Guardar en Calendario
                 </a>
             </div>
@@ -369,572 +367,236 @@
         </div>
     </section>
 
-    <!-- 4. BENDICIÓN DE MIS PADRES -->
-    <section class="py-14 px-4 relative z-10 reveal">
-        <div class="max-w-md mx-auto text-center">
-            <div class="glass-card rounded-[2rem] px-6 py-9 relative overflow-hidden">
-                <div class="w-12 h-12 rounded-full bg-abyss/60 border border-ocean-champagne/40 flex items-center justify-center mx-auto mb-5 text-ocean-champagne">
-                    <i class="fas fa-crown text-xl"></i>
-                </div>
-                <p class="font-editorial italic text-lg sm:text-xl text-white/90 mb-8 leading-relaxed">
-                    "Con la bendición de Dios y el amor infinito de quienes han guiado cada uno de mis pasos, tengo el honor de invitarte a celebrar mis XV años."
-                </p>
-                <h3 class="font-royal text-ocean-champagne text-base sm:text-lg tracking-[0.22em] uppercase mb-6">Mis Padres</h3>
-                <div class="space-y-4">
-                    <div class="p-4 rounded-2xl bg-abyss/50 border border-ocean-champagne/25">
-                        <p class="text-[10px] uppercase tracking-[0.28em] text-ocean-champagne mb-1">Mi Padre</p>
-                        <p class="font-editorial text-xl sm:text-2xl text-white font-semibold">Yefry Natanael Lares Belloso</p>
-                    </div>
-                    <div class="p-4 rounded-2xl bg-abyss/50 border border-ocean-champagne/25">
-                        <p class="text-[10px] uppercase tracking-[0.28em] text-ocean-champagne mb-1">Mi Madre</p>
-                        <p class="font-editorial text-xl sm:text-2xl text-white font-semibold">Vidalia Adely Yaquian Carrillo</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- 5. GALERÍA DE RECUERDOS (CARRUSEL TÁCTIL PARA MÓVIL) -->
-    <section class="py-14 relative z-10 reveal">
-        <div class="max-w-md mx-auto px-4 text-center mb-6">
-            <p class="font-editorial italic text-lg text-ocean-champagne mb-1">Instantes inolvidables</p>
-            <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.18em] uppercase">Galería de Recuerdos</h2>
-            <p class="text-[11px] text-white/60 mt-1">Desliza para ver las fotografías</p>
-        </div>
-
-        <!-- Contenedor deslizante -->
-        <div class="flex gap-4 overflow-x-auto snap-x snap-mandatory px-6 pb-4 no-scrollbar max-w-lg mx-auto">
-            <!-- Foto 1 (Reemplaza src con foto real de Abigail) -->
-            <div onclick="openLightbox(this)" class="snap-center shrink-0 w-64 sm:w-72 glass-card p-2.5 rounded-3xl cursor-pointer active:scale-[0.98] transition-transform">
-                <div class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-abyss">
-                    <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/600x800/0b2948/e6c989?text=Foto+1+Abigail'" alt="Sesión XV Años 1" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-abyss/80 via-transparent to-transparent"></div>
-                    <p class="absolute bottom-3 left-3 right-3 font-editorial italic text-base text-ocean-champagne text-center">Ilusión y sueños</p>
-                </div>
-            </div>
-
-            <!-- Foto 2 -->
-            <div onclick="openLightbox(this)" class="snap-center shrink-0 w-64 sm:w-72 glass-card p-2.5 rounded-3xl cursor-pointer active:scale-[0.98] transition-transform">
-                <div class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-abyss">
-                    <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/600x800/0b2948/e6c989?text=Foto+2+Abigail'" alt="Sesión XV Años 2" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-abyss/80 via-transparent to-transparent"></div>
-                    <p class="absolute bottom-3 left-3 right-3 font-editorial italic text-base text-ocean-champagne text-center">Una nueva etapa</p>
-                </div>
-            </div>
-
-            <!-- Foto 3 -->
-            <div onclick="openLightbox(this)" class="snap-center shrink-0 w-64 sm:w-72 glass-card p-2.5 rounded-3xl cursor-pointer active:scale-[0.98] transition-transform">
-                <div class="relative aspect-[3/4] rounded-2xl overflow-hidden bg-abyss">
-                    <img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=80" onerror="this.src='https://placehold.co/600x800/0b2948/e6c989?text=Foto+3+Abigail'" alt="Sesión XV Años 3" class="w-full h-full object-cover">
-                    <div class="absolute inset-0 bg-gradient-to-t from-abyss/80 via-transparent to-transparent"></div>
-                    <p class="absolute bottom-3 left-3 right-3 font-editorial italic text-base text-ocean-champagne text-center">Brillando con luz propia</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Modal Visor de Foto Ampliada -->
-    <div id="lightbox" onclick="closeLightbox()" class="fixed inset-0 z-50 bg-abyss/95 backdrop-blur-md hidden items-center justify-center p-5">
-        <button aria-label="Cerrar foto" class="absolute top-6 right-6 w-11 h-11 rounded-full glass-card text-ocean-champagne flex items-center justify-center text-lg">
-            <i class="fas fa-times"></i>
-        </button>
-        <img id="lightbox-img" src="" alt="Vista ampliada" class="max-h-[82dvh] max-w-full rounded-2xl border border-ocean-champagne/40 shadow-2xl object-contain">
-    </div>
-
-    <!-- 6. UBICACIONES (CEREMONIA Y RECEPCIÓN) -->
-    <section class="py-14 px-4 relative z-10 reveal">
+    <!-- 3.5. CON LA BENDICIÓN DE MIS PADRES -->
+    <section id="padres" class="py-12 px-4 relative z-10 reveal">
         <div class="max-w-md mx-auto">
-            <div class="text-center mb-10">
-                <p class="font-editorial italic text-lg text-ocean-champagne mb-1">Acompáñame en cada momento</p>
-                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.18em] uppercase">Dónde &amp; Cuándo</h2>
-            </div>
-
-            <div class="space-y-6">
-                <!-- Ceremonia -->
-                <div class="glass-card rounded-3xl p-7 text-center">
-                    <div class="w-14 h-14 rounded-full bg-abyss/60 border border-ocean-champagne/40 flex items-center justify-center mx-auto mb-5 text-ocean-champagne text-xl">
-                        <i class="fas fa-church"></i>
-                    </div>
-                    <h3 class="font-royal text-lg sm:text-xl text-white mb-1.5">Acción de Gracias</h3>
-                    <p class="text-ocean-champagne font-medium tracking-widest text-xs uppercase mb-4">09 Enero 2027 • 5:00 PM</p>
-                    <p class="font-editorial text-xl text-white mb-0.5">Santa Elena, Petén</p>
-                    <p class="text-[11px] tracking-wider text-white/70 uppercase mb-6">Flores, Petén, Guatemala</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=16.914323421864253,-89.94261291880751" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-3.5 px-5 rounded-full border border-ocean-champagne/60 text-ocean-champagne active:bg-ocean-champagne active:text-abyss text-xs font-semibold tracking-[0.18em] uppercase transition-all">
-                        <i class="fas fa-location-dot mr-2"></i> Ver en Google Maps
-                    </a>
+            <div class="glass-card rounded-[2rem] p-7 sm:p-8 text-center border border-ocean-champagne/35">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full border border-ocean-champagne/45 bg-abyss/70 flex items-center justify-center text-ocean-champagne shadow-[0_0_20px_rgba(230,201,137,0.25)]">
+                    <i class="fas fa-heart text-base"></i>
                 </div>
 
-                <!-- Recepción -->
-                <div class="glass-card rounded-3xl p-7 text-center">
-                    <div class="w-14 h-14 rounded-full bg-abyss/60 border border-ocean-champagne/40 flex items-center justify-center mx-auto mb-5 text-ocean-champagne text-xl">
-                        <i class="fas fa-champagne-glasses"></i>
-                    </div>
-                    <h3 class="font-royal text-lg sm:text-xl text-white mb-1.5">Recepción &amp; Gala</h3>
-                    <p class="text-ocean-champagne font-medium tracking-widest text-xs uppercase mb-4">09 Enero 2027 • 7:00 PM</p>
-                    <p class="font-editorial text-xl text-white mb-0.5">Salón de Eventos • Santa Elena</p>
-                    <p class="text-[11px] tracking-wider text-white/70 uppercase mb-6">Flores, Petén, Guatemala</p>
-                    <a href="https://www.google.com/maps/search/?api=1&query=16.914323421864253,-89.94261291880751" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center w-full py-3.5 px-5 rounded-full border border-ocean-champagne/60 text-ocean-champagne active:bg-ocean-champagne active:text-abyss text-xs font-semibold tracking-[0.18em] uppercase transition-all">
-                        <i class="fas fa-location-dot mr-2"></i> Ver en Google Maps
-                    </a>
+                <p class="font-editorial italic text-lg text-ocean-champagne mb-1">Con la bendición de Dios y de mis padres</p>
+
+                <div class="flex items-center justify-center gap-3 my-4">
+                    <span class="h-px w-10 bg-gradient-to-r from-transparent to-ocean-champagne"></span>
+                    <i class="fas fa-gem text-[10px] text-ocean-champagne"></i>
+                    <span class="h-px w-10 bg-gradient-to-l from-transparent to-ocean-champagne"></span>
+                </div>
+
+                <div class="space-y-2 mt-4">
+                    <p class="font-editorial text-2xl text-white leading-snug">Yefry Natanael Lares Belloso</p>
+                    <p class="font-script text-3xl gold-shimmer leading-none">&amp;</p>
+                    <p class="font-editorial text-2xl text-white leading-snug">Vidalia Adely Yaquian Carrillo</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- 7. CRONOGRAMA DE LA VELADA -->
-    <section class="py-14 px-4 relative z-10 reveal">
-        <div class="max-w-md mx-auto glass-card rounded-[2rem] px-6 py-9">
-            <div class="text-center mb-8">
-                <p class="font-editorial italic text-lg text-ocean-champagne mb-1">Programa de la noche</p>
-                <h2 class="font-royal text-xl text-white tracking-[0.18em] uppercase">Itinerario</h2>
-            </div>
-
-            <div class="relative border-l border-ocean-champagne/35 ml-5 space-y-7">
-                <!-- Hito 1 -->
-                <div class="relative pl-7">
-                    <span class="absolute -left-[15px] top-0.5 w-7 h-7 rounded-full bg-abyss border border-ocean-champagne text-ocean-champagne flex items-center justify-center text-xs">
-                        <i class="fas fa-church"></i>
-                    </span>
-                    <p class="text-[11px] font-semibold tracking-widest text-ocean-champagne uppercase">5:00 PM</p>
-                    <h4 class="font-editorial text-xl text-white font-semibold">Misa de Acción de Gracias</h4>
-                    <p class="text-xs text-white/70">Dando gracias a Dios por mis 15 años</p>
+    <!-- 4. DÓNDE SE REALIZARÁ (Sin sección de Recepción & Gala ni Galería ni Itinerario) -->
+    <section id="ubicacion" class="py-12 px-4 relative z-10 reveal">
+        <div class="max-w-md mx-auto">
+            <div class="glass-card rounded-[2rem] p-7 sm:p-8 text-center border border-ocean-champagne/35">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-full border border-ocean-champagne/45 bg-abyss/70 flex items-center justify-center text-ocean-champagne shadow-[0_0_20px_rgba(230,201,137,0.25)]">
+                    <i class="fas fa-building text-xl"></i>
                 </div>
 
-                <!-- Hito 2 -->
-                <div class="relative pl-7">
-                    <span class="absolute -left-[15px] top-0.5 w-7 h-7 rounded-full bg-abyss border border-ocean-champagne text-ocean-champagne flex items-center justify-center text-xs">
-                        <i class="fas fa-door-open"></i>
-                    </span>
-                    <p class="text-[11px] font-semibold tracking-widest text-ocean-champagne uppercase">7:00 PM</p>
-                    <h4 class="font-editorial text-xl text-white font-semibold">Recepción de Invitados</h4>
-                    <p class="text-xs text-white/70">Bienvenida en el salón de gala</p>
-                </div>
+                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.16em] uppercase mb-2">Dónde se Realizará</h2>
+                <p class="text-xs sm:text-sm tracking-[0.2em] text-ocean-champagne uppercase mb-5">09 Enero 2027 • 7:00 PM</p>
 
-                <!-- Hito 3 -->
-                <div class="relative pl-7">
-                    <span class="absolute -left-[15px] top-0.5 w-7 h-7 rounded-full bg-abyss border border-ocean-champagne text-ocean-champagne flex items-center justify-center text-xs">
-                        <i class="fas fa-crown"></i>
-                    </span>
-                    <p class="text-[11px] font-semibold tracking-widest text-ocean-champagne uppercase">8:00 PM</p>
-                    <h4 class="font-editorial text-xl text-white font-semibold">Entrada Triunfal &amp; Vals</h4>
-                    <p class="text-xs text-white/70">El momento más esperado de la noche</p>
-                </div>
+                <p class="font-editorial text-2xl text-white leading-snug mb-1">Salón de Eventos Las Palmas</p>
+                <p class="text-[11px] uppercase tracking-[0.22em] text-white/70 mb-7">Santa Elena, Flores, Petén, Guatemala</p>
 
-                <!-- Hito 4 -->
-                <div class="relative pl-7">
-                    <span class="absolute -left-[15px] top-0.5 w-7 h-7 rounded-full bg-abyss border border-ocean-champagne text-ocean-champagne flex items-center justify-center text-xs">
-                        <i class="fas fa-champagne-glasses"></i>
-                    </span>
-                    <p class="text-[11px] font-semibold tracking-widest text-ocean-champagne uppercase">8:45 PM</p>
-                    <h4 class="font-editorial text-xl text-white font-semibold">Brindis &amp; Cena de Gala</h4>
-                    <p class="text-xs text-white/70">Compartiendo juntos esta alegría</p>
-                </div>
-
-                <!-- Hito 5 -->
-                <div class="relative pl-7">
-                    <span class="absolute -left-[15px] top-0.5 w-7 h-7 rounded-full bg-abyss border border-ocean-champagne text-ocean-champagne flex items-center justify-center text-xs">
-                        <i class="fas fa-music"></i>
-                    </span>
-                    <p class="text-[11px] font-semibold tracking-widest text-ocean-champagne uppercase">10:00 PM</p>
-                    <h4 class="font-editorial text-xl text-white font-semibold">¡A Bailar!</h4>
-                    <p class="text-xs text-white/70">Celebración hasta el amanecer</p>
-                </div>
+                <a href="https://maps.google.com/?q=16.914323421864253,-89.94261291880751" target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-3 py-4 px-6 rounded-full border border-ocean-champagne/55 bg-abyss/60 text-ocean-champagne hover:bg-ocean-champagne hover:text-abyss transition-all duration-300 text-xs font-medium uppercase tracking-[0.22em] active:scale-95">
+                    <i class="fas fa-location-dot text-sm"></i>
+                    <span>Ver en Google Maps</span>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- 8. VESTIMENTA Y REGALOS -->
-    <section class="py-12 px-4 relative z-10 reveal">
-        <div class="max-w-md mx-auto space-y-6">
-            <div class="glass-card rounded-3xl p-7 text-center">
-                <i class="fas fa-user-tie text-2xl text-ocean-champagne mb-3.5"></i>
-                <h3 class="font-royal text-base text-white uppercase tracking-[0.2em] mb-1.5">Código de Vestimenta</h3>
-                <p class="text-ocean-champagne text-xs font-semibold tracking-widest uppercase mb-2.5">Formal / Gala</p>
-                <p class="font-editorial text-lg text-white/85 leading-relaxed">
-                    Agradecemos reservar los tonos <span class="text-ocean-champagne font-semibold">azul rey y plateado</span> exclusivamente para la quinceañera.
-                </p>
-            </div>
-            <div class="glass-card rounded-3xl p-7 text-center">
-                <i class="fas fa-envelope-open-text text-2xl text-ocean-champagne mb-3.5"></i>
-                <h3 class="font-royal text-base text-white uppercase tracking-[0.2em] mb-1.5">Lluvia de Sobres</h3>
-                <p class="text-ocean-champagne text-xs font-semibold tracking-widest uppercase mb-2.5">Presente</p>
-                <p class="font-editorial text-lg text-white/85 leading-relaxed">
-                    Tu compañía es mi mayor alegría. Si deseas obsequiarme un detalle, contaremos con un cofre en la recepción.
+    <!-- 5. CÓDIGO DE VESTIMENTA (Sin la palabra "de gala") -->
+    <section id="vestimenta" class="py-12 px-4 relative z-10 reveal">
+        <div class="max-w-md mx-auto">
+            <div class="glass-card rounded-[2rem] p-7 sm:p-8 text-center border border-ocean-champagne/35">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-full border border-ocean-champagne/45 bg-abyss/70 flex items-center justify-center text-ocean-champagne shadow-[0_0_20px_rgba(230,201,137,0.25)]">
+                    <i class="fas fa-user-tie text-xl"></i>
+                </div>
+
+                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.16em] uppercase mb-2">Código de Vestimenta</h2>
+                <p class="font-editorial italic text-2xl text-ocean-champagne mb-3">Formal Elegante</p>
+                <p class="text-xs text-white/75 leading-relaxed max-w-xs mx-auto">
+                    Nos encantará verte lucir espectacular en esta noche especial.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- 9. CONFIRMACIÓN DE ASISTENCIA (RSVP WHATSAPP) -->
-    <section class="py-16 px-4 relative z-10 reveal">
-        <div class="max-w-md mx-auto glass-card px-6 py-9 rounded-[2rem] border border-ocean-champagne/40">
-            <div class="text-center mb-7">
-                <span class="text-ocean-champagne text-xs tracking-[0.3em]">✦ ✧ ✦</span>
-                <h2 class="font-script text-5xl gold-shimmer mt-2 mb-1.5">Confirma tu Asistencia</h2>
-                <p class="font-editorial italic text-base text-white/85">Será un honor contar con tu presencia en esta noche inolvidable.</p>
-            </div>
+    <!-- 6. CONFIRMACIÓN POR WHATSAPP -->
+    <section id="confirmacion" class="py-12 pb-28 px-4 relative z-10 reveal">
+        <div class="max-w-md mx-auto">
+            <div class="glass-card rounded-[2rem] p-7 sm:p-8 text-center border border-ocean-champagne/35">
+                <div class="w-14 h-14 mx-auto mb-4 rounded-full border border-ocean-champagne/45 bg-abyss/70 flex items-center justify-center text-ocean-champagne shadow-[0_0_20px_rgba(230,201,137,0.25)]">
+                    <i class="fab fa-whatsapp text-2xl"></i>
+                </div>
 
-            <form id="rsvp-form" onsubmit="sendWhatsApp(event)" class="space-y-4 text-left">
-                <div>
-                    <label for="guest-name" class="block text-[10px] uppercase tracking-[0.22em] text-ocean-champagne mb-1.5">Nombre Completo</label>
-                    <input type="text" id="guest-name" required placeholder="Ej. Familia Morales" class="w-full px-4 py-3.5 text-sm rounded-xl bg-abyss/70 border border-ocean-champagne/30 text-white placeholder-white/40 focus:outline-none focus:border-ocean-champagne">
-                </div>
-                <div>
-                    <label for="guest-attendance" class="block text-[10px] uppercase tracking-[0.22em] text-ocean-champagne mb-1.5">¿Nos acompañarás?</label>
-                    <select id="guest-attendance" onchange="toggleGuestCount()" class="w-full px-4 py-3.5 text-sm rounded-xl bg-abyss/85 border border-ocean-champagne/30 text-white focus:outline-none focus:border-ocean-champagne">
-                        <option value="¡Sí, ahí estaré con mucho gusto!">¡Sí, ahí estaré con mucho gusto!</option>
-                        <option value="Lamentablemente no podré asistir">Lamentablemente no podré asistir</option>
-                    </select>
-                </div>
-                <div id="guest-count-wrapper" class="transition-opacity duration-300">
-                    <label for="guest-count" class="block text-[10px] uppercase tracking-[0.22em] text-ocean-champagne mb-1.5">Número de Invitados</label>
-                    <input type="number" id="guest-count" min="1" max="15" value="1" class="w-full px-4 py-3.5 text-sm rounded-xl bg-abyss/70 border border-ocean-champagne/30 text-white focus:outline-none focus:border-ocean-champagne">
-                </div>
-                <div>
-                    <label for="guest-message" class="block text-[10px] uppercase tracking-[0.22em] text-ocean-champagne mb-1.5">Dedicatoria para Dilia Abigail</label>
-                    <textarea id="guest-message" rows="2" placeholder="Escribe tus buenos deseos..." class="w-full px-4 py-3.5 text-sm rounded-xl bg-abyss/70 border border-ocean-champagne/30 text-white placeholder-white/40 focus:outline-none focus:border-ocean-champagne"></textarea>
-                </div>
-                <button type="submit" class="w-full py-4 mt-2 bg-gradient-to-r from-ocean-champagne via-[#fff1d0] to-ocean-champagne text-abyss font-bold text-xs uppercase tracking-[0.2em] rounded-xl shadow-[0_0_20px_rgba(230,201,137,0.35)] active:scale-95 transition-all flex items-center justify-center gap-2">
-                    <i class="fab fa-whatsapp text-lg"></i> Confirmar por WhatsApp
-                </button>
-            </form>
+                <h2 class="font-royal text-xl sm:text-2xl text-white tracking-[0.16em] uppercase mb-2">Confirma tu Asistencia</h2>
+                <p class="font-editorial italic text-lg text-ocean-champagne mb-4">Tu presencia es mi mejor regalo</p>
+                <p class="text-xs text-white/75 leading-relaxed max-w-xs mx-auto mb-6">
+                    Por favor confírmanos tu asistencia por WhatsApp para reservar tu lugar en esta noche especial.
+                </p>
 
-            <!-- Botones para compartir la invitación desde el teléfono -->
-            <div class="mt-7 pt-6 border-t border-ocean-champagne/20 text-center">
-                <p class="text-[10px] uppercase tracking-[0.25em] text-white/65 mb-3">Comparte esta invitación</p>
-                <div class="flex items-center justify-center gap-3">
-                    <button type="button" onclick="shareInvitation()" class="flex-1 py-3 px-4 rounded-xl border border-ocean-champagne/40 bg-abyss/50 text-ocean-champagne text-[11px] font-medium uppercase tracking-wider active:scale-95 transition-transform flex items-center justify-center gap-2">
-                        <i class="fas fa-share-nodes"></i> Compartir
-                    </button>
-                    <button type="button" onclick="copyLink()" class="flex-1 py-3 px-4 rounded-xl border border-ocean-champagne/40 bg-abyss/50 text-ocean-champagne text-[11px] font-medium uppercase tracking-wider active:scale-95 transition-transform flex items-center justify-center gap-2">
-                        <i class="far fa-copy"></i> Copiar Enlace
-                    </button>
-                </div>
+                <a href="https://wa.me/50250889845?text=Hola%2C%20confirmo%20con%20mucho%20gusto%20mi%20asistencia%20a%20los%20XV%20A%C3%B1os%20de%20Dilia%20Abigail%20Lares%20Yaquian." target="_blank" rel="noopener noreferrer" class="w-full inline-flex items-center justify-center gap-3 py-4 px-6 rounded-full bg-gradient-to-r from-ocean-champagne via-[#fff2d2] to-ocean-champagne text-abyss font-semibold shadow-[0_0_25px_rgba(230,201,137,0.45)] transition-all duration-300 text-xs uppercase tracking-[0.22em] active:scale-95">
+                    <i class="fab fa-whatsapp text-base"></i>
+                    <span>Confirmar por WhatsApp</span>
+                </a>
             </div>
         </div>
     </section>
 
-    <!-- FOOTER (CON ESPACIO PARA LA BARRA DE MÚSICA EN MÓVIL) -->
-    <footer class="pt-10 pb-28 border-t border-ocean-champagne/15 text-center px-4 relative z-10">
-        <p class="font-script text-3xl text-ocean-champagne mb-1">Dilia Abigail Lares Yaquian</p>
-        <p class="text-[10px] tracking-[0.26em] uppercase text-white/60">09 • Enero • 2027 • Santa Elena, Petén</p>
-    </footer>
-
-    <!-- SCRIPTS -->
     <script>
-        // 1. Notificación Toast elegante (sin alert())
-        function showToast(message) {
-            const toast = document.getElementById('toast-msg');
-            const text = document.getElementById('toast-text');
-            text.textContent = message;
-            toast.classList.remove('opacity-0', '-translate-y-4');
-            toast.classList.add('opacity-100', 'translate-y-0');
+        // --- 1. Partículas de perlas ascendentes ---
+        function createParticles() {
+            const container = document.getElementById('particles-container');
+            if (!container) return;
+            for (let i = 0; i < 18; i++) {
+                const p = document.createElement('div');
+                p.className = 'pearl-particle';
+                const size = Math.random() * 6 + 3;
+                p.style.width = `${size}px`;
+                p.style.height = `${size}px`;
+                p.style.left = `${Math.random() * 100}%`;
+                p.style.animationDuration = `${Math.random() * 8 + 7}s`;
+                p.style.animationDelay = `${Math.random() * 5}s`;
+                container.appendChild(p);
+            }
+        }
+
+        // --- 2. Apertura de cortina ---
+        function enterInvitation() {
+            const seal = document.getElementById('welcome-seal');
+            const left = document.getElementById('curtain-left');
+            const right = document.getElementById('curtain-right');
+            const screen = document.getElementById('welcome-screen');
+            const body = document.getElementById('main-body');
+
+            seal.classList.add('seal-fade-out');
+            setTimeout(() => {
+                left.classList.add('curtain-open-left');
+                right.classList.add('curtain-open-right');
+                body.classList.remove('overflow-hidden');
+            }, 300);
 
             setTimeout(() => {
-                toast.classList.remove('opacity-100', 'translate-y-0');
+                screen.style.display = 'none';
+            }, 1600);
+
+            // Intentar reproducir música
+            const audio = document.getElementById('bg-music');
+            if (audio) {
+                audio.play().then(() => updateMusicUI(true)).catch(() => {
+                    showToast('Toca Play o importa tu audio MP3');
+                });
+            }
+        }
+
+        // --- 3. Toast notification ---
+        function showToast(msg) {
+            const toast = document.getElementById('toast-msg');
+            const text = document.getElementById('toast-text');
+            if (!toast || !text) return;
+            text.textContent = msg;
+            toast.classList.remove('opacity-0', '-translate-y-4');
+            setTimeout(() => {
                 toast.classList.add('opacity-0', '-translate-y-4');
             }, 2600);
         }
 
-        // 2. Partículas flotantes (optimizadas para rendimiento móvil)
-        function createParticles() {
-            const container = document.getElementById('particles-container');
-            const count = window.innerWidth < 640 ? 16 : 28;
-            for (let i = 0; i < count; i++) {
-                const particle = document.createElement('div');
-                particle.classList.add('pearl-particle');
-                const size = Math.random() * 4 + 2;
-                particle.style.width = `${size}px`;
-                particle.style.height = `${size}px`;
-                particle.style.left = `${Math.random() * 100}vw`;
-                particle.style.animationDuration = `${Math.random() * 12 + 10}s`;
-                particle.style.animationDelay = `-${Math.random() * 10}s`;
-                container.appendChild(particle);
-            }
-        }
-        createParticles();
-
-        // 3. Animación Scroll Reveal
-        const observer = new IntersectionObserver((entries) => {
-            entries.forEach(entry => {
-                if (entry.isIntersecting) {
-                    entry.target.classList.add('active');
-                }
-            });
-        }, { threshold: 0.1 });
-
-        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
-
-        // 4. Control de música con fade-in, ecualizador y barra de progreso
-        const music = document.getElementById("bg-music");
-        const musicIcon = document.getElementById("music-icon");
-        const musicBtn = document.getElementById("music-btn");
-        const musicSeek = document.getElementById("music-seek");
-        const musicTime = document.getElementById("music-time");
-        const musicTitle = document.getElementById("music-title");
-        const welcomeSongLabel = document.getElementById("welcome-song-label");
-        const eqIndicator = document.getElementById("eq-indicator");
-        let isPlaying = false;
-        let fadeInterval = null;
-        let importedAudioUrl = null;
-
-        function triggerAudioImport() {
-            document.getElementById("audio-upload").click();
-        }
-
-        function importAudioFile(event) {
-            const file = event.target.files[0];
-            if (!file) return;
-
-            if (importedAudioUrl) {
-                URL.revokeObjectURL(importedAudioUrl);
-            }
-
-            importedAudioUrl = URL.createObjectURL(file);
-            music.src = importedAudioUrl;
-            music.load();
-
-            const cleanName = file.name.replace(/\.[^/.]+$/, "");
-            musicTitle.textContent = cleanName;
-            welcomeSongLabel.innerHTML = `<i class="fas fa-music mr-1"></i> "${cleanName}"`;
-            musicSeek.value = 0;
-            musicTime.textContent = "0:00";
-
-            showToast(`Audio cargado: ${cleanName}`);
-
-            // Si ya se abrió la invitación, reproducir de inmediato el audio importado
-            const welcomeScreen = document.getElementById("welcome-screen");
-            if (welcomeScreen.style.display === "none") {
-                music.volume = 0.05;
-                music.play().then(() => {
-                    setPlayingUI(true);
-                    fadeVolume(0.75, 900);
-                }).catch(() => {});
-            }
-        }
-
-        function fadeVolume(targetVol, durationMs = 1500, onComplete = null) {
-            clearInterval(fadeInterval);
-            const startVol = music.volume;
-            const steps = 25;
-            const stepTime = durationMs / steps;
-            let currentStep = 0;
-
-            fadeInterval = setInterval(() => {
-                currentStep++;
-                const progress = currentStep / steps;
-                music.volume = Math.max(0, Math.min(1, startVol + (targetVol - startVol) * progress));
-                if (currentStep >= steps) {
-                    clearInterval(fadeInterval);
-                    if (onComplete) onComplete();
-                }
-            }, stepTime);
-        }
-
-        function setPlayingUI(playing) {
-            isPlaying = playing;
-            if (playing) {
-                musicIcon.classList.replace("fa-play", "fa-pause");
-                musicIcon.classList.remove("ml-0.5");
-                musicBtn.classList.add("music-active");
-                eqIndicator.classList.add("eq-playing");
+        // --- 4. Controles de música ---
+        const audio = document.getElementById('bg-music');
+        function updateMusicUI(isPlaying) {
+            const icon = document.getElementById('music-icon');
+            const btn = document.getElementById('music-btn');
+            const eq = document.getElementById('eq-indicator');
+            if (isPlaying) {
+                icon.className = 'fas fa-pause text-sm';
+                btn.classList.add('music-active');
+                eq.classList.add('eq-playing');
             } else {
-                musicIcon.classList.replace("fa-pause", "fa-play");
-                musicIcon.classList.add("ml-0.5");
-                musicBtn.classList.remove("music-active");
-                eqIndicator.classList.remove("eq-playing");
+                icon.className = 'fas fa-play text-sm ml-0.5';
+                btn.classList.remove('music-active');
+                eq.classList.remove('eq-playing');
             }
-        }
-
-        function enterInvitation() {
-            document.body.classList.remove("overflow-hidden");
-
-            const welcomeScreen = document.getElementById("welcome-screen");
-            const welcomeSeal = document.getElementById("welcome-seal");
-            const curtainLeft = document.getElementById("curtain-left");
-            const curtainRight = document.getElementById("curtain-right");
-
-            // 1. Desvanecer el sello central
-            welcomeSeal.classList.add("seal-fade-out");
-            welcomeScreen.style.pointerEvents = "none";
-
-            // 2. Abrir ambas hojas de la cortina hacia los lados
-            setTimeout(() => {
-                curtainLeft.classList.add("curtain-open-left");
-                curtainRight.classList.add("curtain-open-right");
-            }, 220);
-
-            // 3. Ocultar contenedor tras completar la apertura
-            setTimeout(() => {
-                welcomeScreen.style.display = "none";
-            }, 1450);
-
-            // 4. Iniciar música con fade-in suave
-            music.volume = 0.05;
-            music.play().then(() => {
-                setPlayingUI(true);
-                fadeVolume(0.75, 1600);
-            }).catch(err => {
-                console.log("Audio en espera de interacción:", err);
-            });
         }
 
         function toggleMusic() {
-            if (isPlaying) {
-                fadeVolume(0, 400, () => {
-                    music.pause();
-                    setPlayingUI(false);
-                });
+            if (audio.paused) {
+                audio.play().then(() => updateMusicUI(true)).catch(() => showToast('Importa un archivo MP3 para escuchar'));
             } else {
-                music.volume = 0.05;
-                music.play().then(() => {
-                    setPlayingUI(true);
-                    fadeVolume(0.75, 900);
-                }).catch(err => {
-                    showToast("Toca nuevamente para activar el audio");
-                });
+                audio.pause();
+                updateMusicUI(false);
             }
         }
 
         function restartMusic() {
-            music.currentTime = 0;
-            if (!isPlaying) {
-                toggleMusic();
+            audio.currentTime = 0;
+            if (audio.paused) audio.play().catch(() => {});
+            updateMusicUI(!audio.paused);
+        }
+
+        function seekMusic(val) {
+            if (audio.duration) {
+                audio.currentTime = (val / 100) * audio.duration;
             }
         }
 
-        function seekMusic(percent) {
-            if (!isNaN(music.duration) && music.duration > 0) {
-                music.currentTime = (percent / 100) * music.duration;
-            }
+        function triggerAudioImport() {
+            document.getElementById('audio-upload').click();
         }
 
-        function formatTime(sec) {
-            if (isNaN(sec) || !isFinite(sec)) return "0:00";
-            const m = Math.floor(sec / 60);
-            const s = Math.floor(sec % 60);
-            return `${m}:${s < 10 ? "0" + s : s}`;
+        function importAudioFile(e) {
+            const file = e.target.files[0];
+            if (!file) return;
+            const url = URL.createObjectURL(file);
+            audio.src = url;
+            document.getElementById('music-title').textContent = file.name.replace(/\.[^/.]+$/, '');
+            document.getElementById('welcome-song-label').innerHTML = `<i class="fas fa-music mr-1"></i> ${file.name.replace(/\.[^/.]+$/, '')}`;
+            audio.play().then(() => updateMusicUI(true)).catch(() => {});
+            showToast('Audio cargado correctamente');
         }
 
-        music.addEventListener("timeupdate", () => {
-            if (!isNaN(music.duration) && music.duration > 0) {
-                musicSeek.value = (music.currentTime / music.duration) * 100;
+        audio.addEventListener('timeupdate', () => {
+            const seek = document.getElementById('music-seek');
+            const time = document.getElementById('music-time');
+            if (audio.duration) {
+                seek.value = (audio.currentTime / audio.duration) * 100;
+                const mins = Math.floor(audio.currentTime / 60);
+                const secs = Math.floor(audio.currentTime % 60).toString().padStart(2, '0');
+                time.textContent = `${mins}:${secs}`;
             }
-            musicTime.textContent = formatTime(music.currentTime);
         });
 
-        // Pausar música automáticamente al cambiar de app o bloquear el teléfono
-        document.addEventListener("visibilitychange", () => {
-            if (document.hidden && isPlaying) {
-                clearInterval(fadeInterval);
-                music.pause();
-                setPlayingUI(false);
-            }
-        });
-
-        // 5. Cuenta regresiva (09 Enero 2027, 5:00 PM hora Guatemala)
-        const eventDate = new Date("2027-01-09T17:00:00-06:00").getTime();
-        let countdownInterval;
-
+        // --- 5. Cuenta regresiva ---
+        const targetDate = new Date('2027-01-09T17:00:00-06:00').getTime();
         function updateCountdown() {
             const now = new Date().getTime();
-            const distance = eventDate - now;
-
-            if (distance < 0) {
-                clearInterval(countdownInterval);
-                document.getElementById("cuenta-regresiva").innerHTML = "<h2 class='font-script text-5xl gold-shimmer'>¡Hoy es el gran día!</h2>";
-                return;
-            }
-
-            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
-            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
-            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
-
-            document.getElementById("days").innerText = days < 10 ? "0" + days : days;
-            document.getElementById("hours").innerText = hours < 10 ? "0" + hours : hours;
-            document.getElementById("minutes").innerText = minutes < 10 ? "0" + minutes : minutes;
-            document.getElementById("seconds").innerText = seconds < 10 ? "0" + seconds : seconds;
+            const diff = Math.max(0, targetDate - now);
+            document.getElementById('days').textContent = Math.floor(diff / (1000 * 60 * 60 * 24)).toString().padStart(2, '0');
+            document.getElementById('hours').textContent = Math.floor((diff / (1000 * 60 * 60)) % 24).toString().padStart(2, '0');
+            document.getElementById('minutes').textContent = Math.floor((diff / (1000 * 60)) % 60).toString().padStart(2, '0');
+            document.getElementById('seconds').textContent = Math.floor((diff / 1000) % 60).toString().padStart(2, '0');
         }
+        setInterval(updateCountdown, 1000);
         updateCountdown();
-        countdownInterval = setInterval(updateCountdown, 1000);
 
-        // 6. Visor de fotos ampliadas (Lightbox)
-        function openLightbox(card) {
-            const img = card.querySelector('img');
-            const lightbox = document.getElementById('lightbox');
-            const lightboxImg = document.getElementById('lightbox-img');
-            lightboxImg.src = img.src;
-            lightbox.classList.remove('hidden');
-            lightbox.classList.add('flex');
-        }
+        // --- 6. Reveal al hacer scroll ---
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('active');
+            });
+        }, { threshold: 0.15 });
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
 
-        function closeLightbox() {
-            const lightbox = document.getElementById('lightbox');
-            lightbox.classList.add('hidden');
-            lightbox.classList.remove('flex');
-        }
-
-        // 7. Lógica RSVP y WhatsApp
-        function toggleGuestCount() {
-            const attendance = document.getElementById("guest-attendance").value;
-            const countInput = document.getElementById("guest-count");
-            const countWrapper = document.getElementById("guest-count-wrapper");
-
-            if (attendance.includes("no podré")) {
-                countInput.disabled = true;
-                countWrapper.style.opacity = "0.4";
-            } else {
-                countInput.disabled = false;
-                countWrapper.style.opacity = "1";
-            }
-        }
-
-        function sendWhatsApp(e) {
-            e.preventDefault();
-            const phoneNumber = "50250889845";
-            const name = document.getElementById("guest-name").value.trim();
-            const attendance = document.getElementById("guest-attendance").value;
-            const isAttending = !attendance.includes("no podré");
-            const count = isAttending ? document.getElementById("guest-count").value : "0";
-            const message = document.getElementById("guest-message").value.trim();
-
-            let text = `¡Hola! Soy *${name}*.\nConfirmo mi respuesta para los XV años de *Dilia Abigail Lares Yaquian*:\n\n• *Asistencia:* ${attendance}`;
-
-            if (isAttending) {
-                text += `\n• *Personas:* ${count}`;
-            }
-
-            if (message !== "") {
-                text += `\n• *Dedicatoria:* "${message}"`;
-            }
-
-            const encodedText = encodeURIComponent(text);
-            window.open(`https://wa.me/${phoneNumber}?text=${encodedText}`, '_blank');
-        }
-
-        // 8. Compartir y copiar enlace
-        function copyLink() {
-            const tempInput = document.createElement('input');
-            tempInput.value = window.location.href;
-            document.body.appendChild(tempInput);
-            tempInput.select();
-            document.execCommand('copy');
-            document.body.removeChild(tempInput);
-            showToast("¡Enlace de la invitación copiado!");
-        }
-
-        function shareInvitation() {
-            if (navigator.share) {
-                navigator.share({
-                    title: 'Mis XV Años • Dilia Abigail Lares Yaquian',
-                    text: 'Te invito a celebrar mis XV años este 09 de Enero de 2027 en Santa Elena, Petén.',
-                    url: window.location.href
-                }).catch(() => {});
-            } else {
-                copyLink();
-            }
-        }
+        createParticles();
     </script>
 </body>
 </html>
